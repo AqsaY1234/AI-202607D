@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+</head>
+<body>
+    <button class="btn btn-info" id="all">All</button>
+    <button class="btn btn-info" id="shirt">Shirt</button>
+    <button class="btn btn-info" id="shoes">Shoes</button>
+
+<div class="container">
+    <div class="row">
+        <div class="card shoes" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmGGyZRtiC9mSpZbj9sZeBtng_9rI3biCZOwsx2kxuKQ&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Shoes</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+<div class="card shoes" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmGGyZRtiC9mSpZbj9sZeBtng_9rI3biCZOwsx2kxuKQ&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Shoes</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+<div class="card shoes" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmGGyZRtiC9mSpZbj9sZeBtng_9rI3biCZOwsx2kxuKQ&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Shoes</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+<div class="card shirt" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv7b6EkVSFBPTjauRDyFqqwX1U_lnmpm-68BJYtxDNRFVc3jG_q-maIH0&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Shirt</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+<div class="card shirt" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv7b6EkVSFBPTjauRDyFqqwX1U_lnmpm-68BJYtxDNRFVc3jG_q-maIH0&s=10" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Shirt</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+    </div>
+</div>
+
+
+
+<script>
+$(document).ready(function(){
+$('#all').click(function(){
+$('.shoes').show();
+$('.shirt').show();
+
+
+})
+
+}
+)
+$(document).ready(function(){
+$('#shirt').click(function(){
+$('.shoes').hide();
+$('.shirt').show();
+
+
+})
+
+}
+)
+$(document).ready(function(){
+$('#shoes').click(function(){
+$('.shoes').show();
+$('.shirt').hide();
+
+
+})
+
+
+
+
+}
+)
+
+
+
+
+</script>
+
+
+
+
+
+
+
+</body>
+</html>
